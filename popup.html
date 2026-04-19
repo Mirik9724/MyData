@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { width: 250px; padding: 15px; font-family: sans-serif; background: #f4f4f4; }
+        .option { margin-bottom: 10px; display: flex; align-items: center; cursor: pointer; }
+        input { margin-right: 10px; }
+        .status { font-size: 0.8em; color: #666; margin-top: 10px; border-top: 1px solid #ccc; pt: 5px; }
+    </style>
+</head>
+<body>
+<h3>Настройки MyData!</h3>
+
+<label class="option">
+    <input type="radio" name="mode" value="all" checked> Фильтровать всё
+</label>
+
+<label class="option">
+    <input type="radio" name="mode" value="smart"> Умный анализ (fetch/XHR)
+</label>
+
+<div class="status" id="stat">Загрузка...</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
